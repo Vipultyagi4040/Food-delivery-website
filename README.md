@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# Food-delivery-website
+This project is a modern, responsive food delivery web application built using React. It allows users to browse restaurants, view menus, add items to a cart, and place orders through a clean and intuitive interface. The application focuses on delivering a smooth user experience with fast performance and dynamic UI updates.
+>>>>>>> d0b2b2552efdca0dad9e63ff3dfac7c655df3dde
